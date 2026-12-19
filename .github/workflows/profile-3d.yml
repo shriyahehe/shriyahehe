@@ -33,6 +33,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           YEAR: 2026
 
+      - name: Trim days before first contribution
+        run: python scripts/trim_contribution_skyline.py
+
       - name: Apply profile language palette
         run: |
           for file in profile-3d-contrib/*.svg; do
