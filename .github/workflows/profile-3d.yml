@@ -1,6 +1,11 @@
 name: GitHub Profile 3D Contribution Skyline
 
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "profile-3d-contrib/**"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
