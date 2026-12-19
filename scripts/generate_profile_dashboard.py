@@ -63,11 +63,27 @@ lang_total = sum(v for _, v in languages) or 1
 
 avatar = requests.get(user["avatarUrl"], timeout=30)
 avatar.raise_for_status()
-image = Image.open(BytesIO(avatar.content)).convert("L").resize((34, 24))
-ramp = " .:-=+*#%@"
+image = Image.open(BytesIO(avatar.content)).convert("RGB")
+# Focus on the head and hair, excluding most of the avatar's decorative border.
+w, h = image.size
+image = image.crop((int(w*0.12), int(h*0.04), int(w*0.88), int(h*0.76)))
+image = image.resize((44, 32), Image.Resampling.LANCZOS)
+ramp = "@%#*+=-:. "
 ascii_rows = []
 for y in range(image.height):
-    ascii_rows.append("".join(ramp[int(image.getpixel((x,y))/255*(len(ramp)-1))] for x in range(image.width)))
+    row = []
+    for x in range(image.width):
+        r, g, b = image.getpixel((x, y))
+        # Keep the warm skin and dark-brown hair from the portrait while
+        # suppressing the teal halo, charcoal background, and navy clothing.
+        is_portrait = r > b * 1.06 and r > g * 0.88 and r > 38
+        if not is_portrait:
+            row.append(" ")
+            continue
+        luminance = 0.2126*r + 0.7152*g + 0.0722*b
+        index = min(len(ramp)-1, int(luminance / 256 * len(ramp)))
+        row.append(ramp[index])
+    ascii_rows.append("".join(row).rstrip())
 
 W,H = 1120,900
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
