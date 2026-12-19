@@ -67,7 +67,7 @@ image = Image.open(BytesIO(avatar.content)).convert("RGB")
 # Focus on the head and hair, excluding most of the avatar's decorative border.
 w, h = image.size
 image = image.crop((int(w*0.12), int(h*0.04), int(w*0.88), int(h*0.76)))
-image = image.resize((44, 32), Image.Resampling.LANCZOS)
+image = image.resize((32, 21), Image.Resampling.LANCZOS)
 ramp = "@%#*+=-:. "
 ascii_rows = []
 for y in range(image.height):
@@ -87,17 +87,17 @@ for y in range(image.height):
 
 W,H = 1120,900
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
-'<rect width="1120" height="760" rx="18" fill="#0d1117"/>',
-'<rect x="1" y="1" width="1118" height="758" rx="17" fill="none" stroke="#263746"/>',
+'<rect width="1120" height="900" rx="18" fill="#0d1117"/>',
+'<rect x="1" y="1" width="1118" height="898" rx="17" fill="none" stroke="#263746"/>',
 '<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.muted{fill:#8b9aa8}.bright{fill:#e6edf3}.accent{fill:#42c5e8}.line{stroke:#263746;stroke-width:1}</style>',
 '<text x="42" y="48" class="muted" font-size="13" letter-spacing="3">GITHUB PROFILE / SHRIYA SHARMA</text>',
 '<text x="42" y="105" class="bright" font-size="38" font-weight="700">SHRIYA SHARMA</text>',
 '<text x="42" y="140" class="accent" font-size="17">SOFTWARE ENGINEERING  /  AI·ML  /  BIOINFORMATICS</text>',
 '<text x="42" y="176" class="muted" font-size="14">B.Tech Bioinformatics · JUIT Solan · India</text>',
 '<line x1="42" y1="205" x2="1078" y2="205" class="line"/>',
-'<text x="42" y="246" class="muted" font-size="12" letter-spacing="2">PROFILE SIGNAL</text>']
+'<text x="42" y="246" class="muted" font-size="12" letter-spacing="2">AVATAR / ASCII STUDY</text>']
 for i,row in enumerate(ascii_rows):
-    out.append(f'<text x="42" y="{285+i*15}" fill="#c5d1dc" font-size="13" xml:space="preserve">{row.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")}</text>')
+    out.append(f'<text x="42" y="{285+i*12}" fill="#c5d1dc" font-size="10" xml:space="preserve">{row.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")}</text>')
 out += [
 '<text x="570" y="270" class="muted" font-size="12" letter-spacing="2">2026 CONTRIBUTIONS</text>',
 f'<text x="570" y="345" class="bright" font-size="66" font-weight="700">{total:,}</text>',
