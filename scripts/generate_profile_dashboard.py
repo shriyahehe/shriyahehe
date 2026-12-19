@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import base64
 import html
 import os
 import requests
@@ -66,6 +67,9 @@ for repository in user["repositories"]["nodes"]:
 languages = sorted(language_sizes.items(), key=lambda item: item[1], reverse=True)[:5]
 language_total = sum(size for _, size in languages) or 1
 
+with open("assets/profile-signal.jpg", "rb") as image_file:
+    portrait_data = base64.b64encode(image_file.read()).decode("ascii")
+
 W, H = 900, 650
 out = [
     f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
@@ -74,24 +78,8 @@ out = [
     '<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.muted{fill:#8996a3}.bright{fill:#e6edf3}.cyan{fill:#55c2d1}.gold{fill:#e3b65b}.line{stroke:#263746;stroke-width:1}</style>',
     '<text x="32" y="37" class="muted" font-size="11" letter-spacing="2.5">SHRIYA SHARMA  /  GITHUB PROFILE</text>',
     '<line x1="32" y1="55" x2="868" y2="55" class="line"/>',
-    '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">SYSTEMS / COMPUTE</text>',
-    '<rect x="48" y="112" width="310" height="350" rx="8" fill="#0a1018" stroke="#263746"/>',
-    '<path d="M70 145 H130 V185 H180 V145 H235 V205 H320 M70 225 H115 V265 H175 V225 H230 V285 H320 M70 325 H130 V365 H205 V325 H260 V405 H320" fill="none" stroke="#2e7f91" stroke-width="1.5" opacity=".9"/>',
-    '<path d="M90 145 V185 M145 185 V225 M205 145 V185 M280 205 V245 M90 265 V325 M160 265 V305 M230 285 V325 M290 365 V405" fill="none" stroke="#55c2d1" stroke-width="1.2" opacity=".65"/>',
-    '<g fill="#0d1117" stroke="#55c2d1" stroke-width="2">',
-    '<circle cx="70" cy="145" r="5"/><circle cx="130" cy="185" r="5"/><circle cx="180" cy="145" r="5"/><circle cx="235" cy="205" r="5"/><circle cx="320" cy="205" r="5"/>',
-    '<circle cx="70" cy="225" r="5"/><circle cx="115" cy="265" r="5"/><circle cx="175" cy="225" r="5"/><circle cx="230" cy="285" r="5"/><circle cx="320" cy="285" r="5"/>',
-    '<circle cx="70" cy="325" r="5"/><circle cx="130" cy="365" r="5"/><circle cx="205" cy="325" r="5"/><circle cx="260" cy="405" r="5"/><circle cx="320" cy="405" r="5"/>',
-    '</g>',
-    '<g fill="#e3b65b"><rect x="87" y="174" width="5" height="5"/><rect x="202" y="244" width="5" height="5"/><rect x="282" y="324" width="5" height="5"/></g>',
-    '<rect x="72" y="430" width="262" height="18" rx="3" fill="#111c27"/>',
-    '<circle cx="84" cy="439" r="3" fill="#55c2d1"/><circle cx="96" cy="439" r="3" fill="#e3b65b"/><circle cx="108" cy="439" r="3" fill="#8996a3"/>',
-    '<path d="M124 439 H184 M194 439 H234 M244 439 H314" stroke="#456071" stroke-width="2" stroke-linecap="round"/>',
-    '<g fill="none" stroke="#314454" stroke-width="1">',
-    '<path d="M38 112 H58 M38 112 V132 M348 112 H368 V132 M38 462 H58 M348 462 H368 V442"/>',
-    '<path d="M48 195 H62 M344 195 H358 M48 295 H62 M344 295 H358"/>',
-    '</g>',
-    '<text x="52" y="490" class="muted" font-size="9" letter-spacing="1.5">NETWORK / LOGIC / EXECUTION</text>',
+    '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">PROFILE SIGNAL</text>',
+    f'<image x="48" y="105" width="310" height="346" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,{portrait_data}"/>',
 
 out += [
     '<line x1="405" y1="78" x2="405" y2="535" class="line"/>',
