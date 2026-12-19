@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import base64
 import html
 import os
 import requests
@@ -67,8 +66,6 @@ for repository in user["repositories"]["nodes"]:
 languages = sorted(language_sizes.items(), key=lambda item: item[1], reverse=True)[:5]
 language_total = sum(size for _, size in languages) or 1
 
-with open("assets/profile-signal.jpg", "rb") as image_file:
-    portrait_data = base64.b64encode(image_file.read()).decode("ascii")
 
 W, H = 900, 650
 out = [
@@ -78,29 +75,26 @@ out = [
     '<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.muted{fill:#8996a3}.bright{fill:#e6edf3}.cyan{fill:#55c2d1}.gold{fill:#e3b65b}.line{stroke:#263746;stroke-width:1}</style>',
     '<text x="32" y="37" class="muted" font-size="11" letter-spacing="2.5">SHRIYA SHARMA  /  GITHUB PROFILE</text>',
     '<line x1="32" y1="55" x2="868" y2="55" class="line"/>',
-    '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">PROFILE SIGNAL</text>',
-    f'<image x="48" y="105" width="310" height="346" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,{portrait_data}"/>',
 ]
 
 out += [
-    '<line x1="405" y1="78" x2="405" y2="535" class="line"/>',
-    '<text x="440" y="105" class="bright" font-size="27" font-weight="700">shriyahehe</text>',
-    '<text x="440" y="132" class="cyan" font-size="13">SOFTWARE ENGINEERING  /  AI·ML</text>',
-    '<text x="440" y="153" class="cyan" font-size="13">BIOINFORMATICS</text>',
-    '<text x="440" y="193" class="muted" font-size="11" letter-spacing="1.5">PROFILE</text>',
-    '<text x="440" y="220" class="bright" font-size="13">B.Tech Bioinformatics · JUIT Solan, India</text>',
-    '<text x="440" y="246" class="bright" font-size="13">Building research-driven software and AI tools.</text>',
-    '<text x="440" y="272" class="bright" font-size="13">Interested in scientific computing and backend systems.</text>',
-    '<text x="440" y="316" class="muted" font-size="11" letter-spacing="1.5">CURRENT WORK</text>',
-    '<text x="440" y="343" class="gold" font-size="13">BioQuery</text>',
-    '<text x="515" y="343" class="muted" font-size="12">AI-assisted bioinformatics research</text>',
-    '<text x="440" y="369" class="gold" font-size="13">NeuroSense</text>',
-    '<text x="535" y="369" class="muted" font-size="12">EEG analysis and explainability</text>',
-    '<text x="440" y="395" class="gold" font-size="13">Dear, Future.</text>',
-    '<text x="545" y="395" class="muted" font-size="12">Digital time-capsule platform</text>',
-    '<text x="440" y="439" class="muted" font-size="11" letter-spacing="1.5">ENGINEERING STACK</text>',
-    '<text x="440" y="466" class="bright" font-size="12">Python · FastAPI · Django · PostgreSQL</text>',
-    '<text x="440" y="490" class="bright" font-size="12">React · Next.js · TypeScript · Git</text>',
+    '<text x="64" y="105" class="bright" font-size="27" font-weight="700">shriyahehe</text>',
+    '<text x="64" y="132" class="cyan" font-size="13">SOFTWARE ENGINEERING  /  AI·ML</text>',
+    '<text x="64" y="153" class="cyan" font-size="13">BIOINFORMATICS</text>',
+    '<text x="64" y="193" class="muted" font-size="11" letter-spacing="1.5">PROFILE</text>',
+    '<text x="64" y="220" class="bright" font-size="13">B.Tech Bioinformatics · JUIT Solan, India</text>',
+    '<text x="64" y="246" class="bright" font-size="13">Building research-driven software and AI tools.</text>',
+    '<text x="64" y="272" class="bright" font-size="13">Interested in scientific computing and backend systems.</text>',
+    '<text x="64" y="316" class="muted" font-size="11" letter-spacing="1.5">CURRENT WORK</text>',
+    '<text x="64" y="343" class="gold" font-size="13">BioQuery</text>',
+    '<text x="139" y="343" class="muted" font-size="12">AI-assisted bioinformatics research</text>',
+    '<text x="64" y="369" class="gold" font-size="13">NeuroSense</text>',
+    '<text x="159" y="369" class="muted" font-size="12">EEG analysis and explainability</text>',
+    '<text x="64" y="395" class="gold" font-size="13">Dear, Future.</text>',
+    '<text x="169" y="395" class="muted" font-size="12">Digital time-capsule platform</text>',
+    '<text x="64" y="439" class="muted" font-size="11" letter-spacing="1.5">ENGINEERING STACK</text>',
+    '<text x="64" y="466" class="bright" font-size="12">Python · FastAPI · Django · PostgreSQL</text>',
+    '<text x="64" y="490" class="bright" font-size="12">React · Next.js · TypeScript · Git</text>',
     '<line x1="32" y1="535" x2="868" y2="535" class="line"/>',
     '<text x="32" y="565" class="muted" font-size="10" letter-spacing="1.8">2026 GITHUB ACTIVITY</text>',
     f'<text x="32" y="613" class="bright" font-size="36" font-weight="700">{total:,}</text>',
