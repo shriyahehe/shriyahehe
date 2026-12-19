@@ -38,7 +38,7 @@ if payload.get("errors"):
     raise RuntimeError(payload["errors"])
 user = payload["data"]["user"]
 calendar = user["contributionsCollection"]["contributionCalendar"]
-days = [d for w in calendar["weeks"] for d in w["contributionDays"]]
+days = [d for w in calendar["weeks"] for d in w["contributionDays"] if d["date"].startswith(str(YEAR))]
 counts = [d["contributionCount"] for d in days]
 active = [d for d in days if d["contributionCount"] > 0]
 longest = current = 0
@@ -69,7 +69,7 @@ ascii_rows = []
 for y in range(image.height):
     ascii_rows.append("".join(ramp[int(image.getpixel((x,y))/255*(len(ramp)-1))] for x in range(image.width)))
 
-W,H = 1120,760
+W,H = 1120,900
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
 '<rect width="1120" height="760" rx="18" fill="#0d1117"/>',
 '<rect x="1" y="1" width="1118" height="758" rx="17" fill="none" stroke="#263746"/>',
@@ -106,12 +106,13 @@ out += [
 '<line x1="42" y1="660" x2="1078" y2="660" class="line"/>',
 '<text x="42" y="700" class="muted" font-size="12" letter-spacing="2">LANGUAGES / PUBLIC REPOSITORIES</text>'
 ]
-x=42
-for name,size in languages:
+for index,(name,size) in enumerate(languages):
     pct=size/lang_total
-    width=390*pct
-    out.append(f'<rect x="{x}" y="718" width="{width:.1f}" height="9" rx="3" fill="{language_colors[name]}"/>')
-    x += width
+    y=735+index*30
+    out.append(f'<text x="42" y="{y+10}" class="bright" font-size="14">{name}</text>')
+    out.append(f'<rect x="220" y="{y}" width="500" height="12" rx="4" fill="#1b2834"/>')
+    out.append(f'<rect x="220" y="{y}" width="{500*pct:.1f}" height="12" rx="4" fill="{language_colors[name]}"/>')
+    out.append(f'<text x="745" y="{y+10}" class="muted" font-size="13">{pct*100:.1f}%</text>')
 out.append('</svg>')
 os.makedirs("assets", exist_ok=True)
 with open("assets/profile-dashboard.svg","w",encoding="utf-8") as f:
