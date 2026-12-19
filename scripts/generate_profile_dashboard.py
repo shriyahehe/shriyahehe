@@ -105,21 +105,19 @@ out += [
     '<text x="365" y="632" class="muted" font-size="10">LONGEST STREAK</text>',
     '<text x="530" y="565" class="muted" font-size="10" letter-spacing="1.8">LANGUAGES</text>',
 ]
-bar_x, bar_y, bar_width = 530, 585, 338
-cursor = bar_x
-for name, size in languages:
-    segment = bar_width * size / language_total
-    color = language_colors[name]
-    out.append(
-        f'<rect x="{cursor:.1f}" y="{bar_y}" width="{segment:.1f}" height="9" fill="{color}"/>'
-    )
-    cursor += segment
-for index, (name, size) in enumerate(languages[:4]):
-    y = 613 + index * 10
+label_x, bar_x, bar_width, percent_x = 530, 650, 170, 842
+row_start, row_gap = 588, 13
+for index, (name, size) in enumerate(languages):
+    y = row_start + index * row_gap
     pct = size / language_total * 100
-    out.append(
-        f'<text x="530" y="{y}" class="muted" font-size="9">{html.escape(name)}  {pct:.1f}%</text>'
-    )
+    color = language_colors[name]
+    fill_width = bar_width * size / language_total
+    out.extend([
+        f'<text x="{label_x}" y="{y}" class="muted" font-size="10">{html.escape(name)}</text>',
+        f'<rect x="{bar_x}" y="{y - 7}" width="{bar_width}" height="6" rx="3" fill="#202b36"/>',
+        f'<rect x="{bar_x}" y="{y - 7}" width="{fill_width:.1f}" height="6" rx="3" fill="{color}"/>',
+        f'<text x="{percent_x}" y="{y}" class="muted" font-size="10" text-anchor="end">{pct:.1f}%</text>',
+    ])
 out.append("</svg>")
 
 os.makedirs("assets", exist_ok=True)
