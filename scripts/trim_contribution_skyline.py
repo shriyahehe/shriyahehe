@@ -7,7 +7,7 @@ import re
 SVG = Path("profile-3d-contrib/profile-night-green.svg")
 YEAR = 2026
 source = SVG.read_text(encoding="utf-8")
-pattern = re.compile(r'<g transform="translate\\(([-\\d.]+) ([-\\d.]+)\\)">[\\s\\S]*?</g>')
+pattern = re.compile(r'<g transform="translate\(([-\d.]+) ([-\d.]+)">[\s\S]*?</g>')
 groups = list(pattern.finditer(source))
 first_active = next(
     (index for index, match in enumerate(groups)
