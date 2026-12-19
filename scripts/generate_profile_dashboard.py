@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
 import html
 import os
-from io import BytesIO
-
 import requests
-from PIL import Image, ImageOps
 
 USER = "shriyahehe"
 YEAR = 2026
