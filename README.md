@@ -133,7 +133,7 @@ React · Next.js · React Native · Tailwind CSS · Git · GitHub · Docker · F
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shriyahehe/shriyahehe/main/profile-3d-contrib/profile-night-green.svg?v=20261219" alt="Three-dimensional GitHub contribution calendar for 2026" width="100%" />
+<img src="https://raw.githubusercontent.com/shriyahehe/shriyahehe/main/profile-3d-contrib/profile-night-green.svg?v=20261219-colors-2" alt="Three-dimensional GitHub contribution calendar for 2026" width="100%" />
 
 <sub>2026 contributions only.</sub>
 
