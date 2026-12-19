@@ -129,13 +129,13 @@ React · Next.js · React Native · Tailwind CSS · Git · GitHub · Docker · F
 
 </div>
 
-## Contribution skyline
+## 2026 contribution skyline
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="Three-dimensional GitHub contribution calendar" width="100%" />
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="Three-dimensional GitHub contribution calendar for 2026" width="100%" />
 
-<sub>Generated from GitHub contribution activity.</sub>
+<sub>2026 contributions only.</sub>
 
 </div>
 
