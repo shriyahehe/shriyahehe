@@ -80,6 +80,7 @@ out = [
     '<line x1="32" y1="55" x2="868" y2="55" class="line"/>',
     '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">PROFILE SIGNAL</text>',
     f'<image x="48" y="105" width="310" height="346" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,{portrait_data}"/>',
+]
 
 out += [
     '<line x1="405" y1="78" x2="405" y2="535" class="line"/>',
