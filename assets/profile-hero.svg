@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Shriya Sharma — Software Engineering, AI/ML and Bioinformatics</title>
+  <desc id="desc">A dark graphite profile banner with a teal technical grid and abstract orbital lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1117"/>
+      <stop offset="0.58" stop-color="#10232b"/>
+      <stop offset="1" stop-color="#123d42"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7d8"/>
+      <stop offset="1" stop-color="#4ba3b5"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8edbd2" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".45">
+    <circle cx="1000" cy="170" r="116" stroke-width="1.5"/>
+    <circle cx="1000" cy="170" r="82" stroke-width="1"/>
+    <ellipse cx="1000" cy="170" rx="180" ry="62" transform="rotate(-28 1000 170)" stroke-width="1.2"/>
+    <path d="M805 270L1135 80M850 305L1180 115" stroke-opacity=".25"/>
+  </g>
+  <circle cx="1095" cy="102" r="5" fill="#6ee7d8"/>
+  <circle cx="886" cy="242" r="4" fill="#6ee7d8" opacity=".8"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="76" y="91" fill="#83d9d1" font-size="15" letter-spacing="4">ENGINEERING / RESEARCH / COMPUTING</text>
+    <text x="72" y="177" fill="#f3f7f8" font-size="64" font-weight="700" letter-spacing="-2">SHRIYA SHARMA</text>
+    <rect x="76" y="207" width="72" height="4" rx="2" fill="url(#accent)"/>
+    <text x="76" y="252" fill="#c2d4d7" font-size="23" letter-spacing=".4">Software Engineering  ·  AI/ML  ·  Bioinformatics</text>
+    <text x="76" y="292" fill="#7fa6aa" font-size="14" letter-spacing="2">JUIT  /  INDIA</text>
+  </g>
+</svg>

@@ -1,30 +1,22 @@
-<!-- Shriya Sharma | Editorial developer portfolio -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1117&height=8&section=header" width="100%" />
+<img src="./assets/profile-hero.svg" alt="Shriya Sharma — Software Engineering, AI/ML and Bioinformatics" width="100%" />
 
-# SHRIYA SHARMA
-
-### Software Engineering · AI/ML · Bioinformatics
-
-Building software where **engineering meets scientific research**.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=63C7C5&center=true&vCenter=true&width=640&lines=Research-driven+software+engineering;AI%2FML+%7C+Scientific+Computing+%7C+Backend+Systems;Turning+complex+problems+into+useful+software)](https://git.io/typing-svg)
-
-[GitHub](https://github.com/shriyahehe) · [Repositories](https://github.com/shriyahehe?tab=repositories) · [Email](mailto:shriyasharma.ina@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1D555B&height=2&section=header" width="100%" />
+<p>
+  <a href="https://github.com/shriyahehe?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="mailto:shriyasharma.ina@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/shriyahehe">GitHub</a>
+</p>
 
 </div>
 
 ## Profile
 
-I am a **B.Tech Bioinformatics student at Jaypee University of Information Technology (JUIT), Solan**, working across software engineering, AI/ML, and computational research.
+I am a **B.Tech Bioinformatics student at Jaypee University of Information Technology (JUIT), Solan**, interested in the intersection of software engineering, AI/ML, and computational research.
 
-My work moves between building practical software systems and exploring how computation can support scientific discovery. I am particularly interested in backend architecture, AI-assisted research tools, data-intensive applications, and reliable engineering.
+I build full-stack applications, backend services, and AI-assisted research tools. My current focus is on reliable Python systems, scientific data workflows, and translating research problems into useful software.
 
-Currently building **BioQuery** and exploring EEG analysis through **NeuroSense**. I also serve as a **Google Gemini Student Ambassador** and **ICP Crewsphere Secretary**.
+Alongside project work, I serve as a **Google Gemini Student Ambassador** and **ICP Crewsphere Secretary**.
 
 ## Selected work
 
@@ -32,7 +24,7 @@ Currently building **BioQuery** and exploring EEG analysis through **NeuroSense*
 <tr>
 <td width="50%" valign="top">
 
-### [01 / BioQuery](https://github.com/shriyahehe/BioQuery)
+### [01 — BioQuery](https://github.com/shriyahehe/BioQuery)
 
 **AI-assisted bioinformatics research**
 
@@ -43,7 +35,7 @@ A research platform for scientific literature discovery, paper analysis, researc
 </td>
 <td width="50%" valign="top">
 
-### [02 / Dear, Future.](https://github.com/shriyahehe/dearfuture)
+### [02 — Dear, Future.](https://github.com/shriyahehe/dearfuture)
 
 **A digital time-capsule experience**
 
@@ -56,7 +48,7 @@ An animated platform for preserving memories and delivering them at a chosen poi
 <tr>
 <td width="50%" valign="top">
 
-### [03 / HireTrack Pro](https://github.com/shriyahehe/hiretrack-pro)
+### [03 — HireTrack Pro](https://github.com/shriyahehe/hiretrack-pro)
 
 **Hiring and applicant tracking**
 
@@ -67,7 +59,7 @@ A full-stack application focused on hiring workflows and applicant management.
 </td>
 <td width="50%" valign="top">
 
-### [04 / NexusDocs](https://github.com/shriyahehe/NexusDocs)
+### [04 — NexusDocs](https://github.com/shriyahehe/NexusDocs)
 
 **Mobile document workflows**
 
@@ -80,7 +72,7 @@ An Android document workflow application built with a cross-platform mobile stac
 <tr>
 <td width="50%" valign="top">
 
-### [05 / Page Pulse](https://github.com/shriyahehe/page-pulse)
+### [05 — Page Pulse](https://github.com/shriyahehe/page-pulse)
 
 **Web auditing**
 
@@ -91,13 +83,13 @@ A web application for inspecting and auditing URLs.
 </td>
 <td width="50%" valign="top">
 
-### 06 / NeuroSense
+### 06 — NeuroSense
 
-**Computational neuroscience exploration**
+**Computational neuroscience**
 
-EEG waveform and spectrogram analysis, event detection, model generalization, and explainable channel contributions.
+Research and prototype work exploring EEG signal analysis, event detection, cross-dataset generalization, and explainable channel contributions.
 
-*Research and prototype work*
+*In development; no public repository linked yet.*
 
 </td>
 </tr>
@@ -111,37 +103,21 @@ EEG waveform and spectrogram analysis, event detection, model generalization, an
 
 **Languages**
 
-- Python
-- C / C++
-- JavaScript
-- TypeScript
-- SQL
+Python · C · C++ · JavaScript · TypeScript · SQL
 
 </td>
 <td width="33%" valign="top">
 
 **Backend and data**
 
-- FastAPI
-- Django
-- Node.js
-- PostgreSQL
-- MySQL
-- Supabase
-- Firebase
+FastAPI · Django · Node.js · PostgreSQL · MySQL · Supabase · Firebase
 
 </td>
 <td width="33%" valign="top">
 
 **Frontend and tools**
 
-- React
-- Next.js
-- React Native
-- Tailwind CSS
-- Git / GitHub
-- Docker
-- Figma
+React · Next.js · React Native · Tailwind CSS · Git · GitHub · Docker · Figma
 
 </td>
 </tr>
@@ -149,21 +125,17 @@ EEG waveform and spectrogram analysis, event detection, model generalization, an
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,react,nextjs,nodejs,fastapi,django,postgres,mysql,supabase,firebase,docker,git,github,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,react,nextjs,nodejs,fastapi,django,postgres,mysql,supabase,firebase,docker,git,github,figma&theme=dark" alt="Technology icons" />
 
 </div>
 
-## GitHub activity
+## Contribution skyline
 
 <div align="center">
 
-<img src="./metrics.svg" alt="Language distribution and contribution calendar" width="100%" />
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="Three-dimensional GitHub contribution calendar" width="100%" />
 
-<img src="./metrics.activity.svg" alt="Recent activity and coding habits" width="100%" />
-
-<img src="./metrics.achievements.svg" alt="GitHub achievements" width="100%" />
-
-<img src="./metrics.repositories.svg" alt="Featured repositories" width="100%" />
+<sub>Generated from GitHub contribution activity.</sub>
 
 </div>
 
@@ -171,12 +143,9 @@ EEG waveform and spectrogram analysis, event detection, model generalization, an
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D555B?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-1D555B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shriyasharma.ina@gmail.com)
+[![Email](https://img.shields.io/badge/Email-173B40?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shriyasharma.ina@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shriyahehe)
 
 <sub>JUIT · Bioinformatics · India</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1117&height=8&section=footer" width="100%" />
 
 </div>
