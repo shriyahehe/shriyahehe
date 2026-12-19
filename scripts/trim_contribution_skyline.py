@@ -8,13 +8,19 @@ SVG = Path("profile-3d-contrib/profile-night-green.svg")
 YEAR = 2026
 source = SVG.read_text(encoding="utf-8")
 
-# Match each day tile group. The generator places its contribution level on
-# the first rectangle as class="cont-top-N", where N=0 means no activity.
-pattern = re.compile(r'<g transform="translate\([^"]+"\)>.*?</g>', re.DOTALL)
+# SVG attributes close the translate(...) expression before the quote.
+# Match each individual day tile, including an optional animateTransform.
+pattern = re.compile(
+    r'<g transform="translate\([^)]*\)">.*?</g>',
+    re.DOTALL,
+)
 groups = list(pattern.finditer(source))
 first_active = next(
-    (i for i, match in enumerate(groups)
-     if re.search(r'class="cont-top-[1-4]"', match.group(0))),
+    (
+        index
+        for index, match in enumerate(groups)
+        if re.search(r'class="cont-top-[1-4]"', match.group(0))
+    ),
     None,
 )
 if first_active is None:
