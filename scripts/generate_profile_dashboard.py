@@ -69,24 +69,6 @@ for repository in user["repositories"]["nodes"]:
 languages = sorted(language_sizes.items(), key=lambda item: item[1], reverse=True)[:5]
 language_total = sum(size for _, size in languages) or 1
 
-avatar_response = requests.get(user["avatarUrl"], timeout=30)
-avatar_response.raise_for_status()
-portrait = Image.open(BytesIO(avatar_response.content)).convert("RGB")
-width, height = portrait.size
-portrait = portrait.crop((
-    int(width * 0.19), int(height * 0.06),
-    int(width * 0.81), int(height * 0.82),
-))
-portrait = ImageOps.grayscale(portrait).resize((43, 34), Image.Resampling.LANCZOS)
-ramp = "@%#*+=-:. "
-ascii_rows = []
-for y in range(portrait.height):
-    row = []
-    for x in range(portrait.width):
-        value = portrait.getpixel((x, y))
-        row.append(ramp[min(len(ramp) - 1, value * len(ramp) // 256)])
-    ascii_rows.append("".join(row).rstrip())
-
 W, H = 900, 650
 out = [
     f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
@@ -95,7 +77,27 @@ out = [
     '<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.muted{fill:#8996a3}.bright{fill:#e6edf3}.cyan{fill:#55c2d1}.gold{fill:#e3b65b}.line{stroke:#263746;stroke-width:1}</style>',
     '<text x="32" y="37" class="muted" font-size="11" letter-spacing="2.5">SHRIYA SHARMA  /  GITHUB PROFILE</text>',
     '<line x1="32" y1="55" x2="868" y2="55" class="line"/>',
-    '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">PORTRAIT / ASCII</text>',
+    '<text x="32" y="83" class="muted" font-size="10" letter-spacing="2">COMPUTATIONAL BIOLOGY / SYSTEMS</text>',
+    '<g fill="none" stroke="#55c2d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">',
+    '<path d="M105 126 C275 176 105 226 275 276 S105 376 275 426"/>',
+    '<path d="M275 126 C105 176 275 226 105 276 S275 376 105 426"/>',
+    '<g stroke="#2e7f91" stroke-width="1.5">',
+    '<path d="M125 136 L255 136 M151 157 L229 157 M178 178 L202 178 M151 198 L229 198 M125 219 L255 219 M151 239 L229 239 M178 259 L202 259 M151 279 L229 279 M125 299 L255 299 M151 319 L229 319 M178 339 L202 339 M151 359 L229 359 M125 379 L255 379 M151 399 L229 399 M178 419 L202 419"/>',
+    '</g></g>',
+    '<g fill="#0d1117" stroke="#55c2d1" stroke-width="2">',
+    '<circle cx="105" cy="126" r="4"/><circle cx="275" cy="126" r="4"/><circle cx="190" cy="226" r="4"/><circle cx="190" cy="326" r="4"/>',
+    '<circle cx="105" cy="426" r="4"/><circle cx="275" cy="426" r="4"/>',
+    '</g>',
+    '<g fill="none" stroke="#e3b65b" stroke-width="1.5" opacity=".9">',
+    '<path d="M67 462 L110 440 L148 455 L190 437 L230 453 L270 436 L315 455"/>',
+    '<path d="M67 472 L110 450 L148 465 L190 447 L230 463 L270 446 L315 465" stroke-dasharray="3 5"/>',
+    '</g>',
+    '<g fill="#55c2d1"><circle cx="67" cy="462" r="3"/><circle cx="148" cy="455" r="3"/><circle cx="230" cy="453" r="3"/><circle cx="315" cy="455" r="3"/></g>',
+    '<g fill="none" stroke="#314454" stroke-width="1">',
+    '<path d="M45 115 H78 M45 115 V148 M330 115 H365 V148 M45 490 H78 M330 490 H365 V457"/>',
+    '<path d="M55 205 H85 M325 205 H355 M55 350 H85 M325 350 H355"/>',
+    '</g>',
+    '<text x="44" y="510" class="muted" font-size="9" letter-spacing="1.5">DNA / SIGNAL / COMPUTE</text>',
 ]
 for index, row in enumerate(ascii_rows):
     escaped = html.escape(row)
